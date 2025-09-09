@@ -869,6 +869,7 @@ const ABTesting = () => {
 function App() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
+      <Toaster position="top-right" richColors />
       <BrowserRouter>
         <div className="flex flex-col lg:flex-row">
           {/* Sidebar Navigation */}

@@ -12,7 +12,7 @@ import { Progress } from './components/ui/progress';
 import { Alert, AlertDescription } from './components/ui/alert';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from './components/ui/dialog';
 import { Label } from './components/ui/label';
-import { toast } from 'sonner';
+import { toast, Toaster } from 'sonner';
 import { 
   BarChart3, 
   Brain, 
